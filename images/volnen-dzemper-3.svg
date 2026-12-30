@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Пример фотографија: Волнен џемпер">
+  <rect width="800" height="1000" fill="#e7ddd2"/>
+  <rect x="36" y="36" width="728" height="928" rx="28" fill="#fffaf4" opacity="0.55"/>
+  <g transform="translate(18 20)">
+        <path d="M255 280 Q400 230 545 280 L600 430 L540 455 L515 340 V740 H285 V340 L260 455 L200 430 Z" fill="#b08968"/>
+        <path d="M330 255 Q400 300 470 255" fill="none" stroke="#5c4033" stroke-width="12"/>
+        </g>
+  <rect x="56" y="56" width="210" height="54" rx="27" fill="#1f1a17"/>
+  <text x="161" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#fffaf4">ПРИМЕР 3/3</text>
+  <text x="400" y="860" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1f1a17">Волнен џемпер</text>
+  <text x="400" y="908" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#5c534c">Мажи · L · 800 ден. · Назад</text>
+  <text x="400" y="948" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#8a7d72">Привремена слика — заменете ја со вистинска фотографија</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Пример фотографија: Маица">
+  <rect width="800" height="1000" fill="#e3e8ee"/>
+  <rect x="36" y="36" width="728" height="928" rx="28" fill="#fffaf4" opacity="0.55"/>
+  <g transform="translate(0 20)">
+        <path d="M290 270 Q400 230 510 270 L545 360 L500 380 L485 330 V740 H315 V330 L300 380 L255 360 Z" fill="#7d93a8"/>
+        <path d="M345 250 Q400 290 455 250" fill="none" stroke="#314556" stroke-width="10"/>
+        </g>
+  <rect x="56" y="56" width="210" height="54" rx="27" fill="#1f1a17"/>
+  <text x="161" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#fffaf4">ПРИМЕР 2/3</text>
+  <text x="400" y="860" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1f1a17">Маица</text>
+  <text x="400" y="908" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#5c534c">Мажи · S · 250 ден. · Детал</text>
+  <text x="400" y="948" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#8a7d72">Привремена слика — заменете ја со вистинска фотографија</text>
+</svg>
