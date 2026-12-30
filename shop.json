@@ -1,0 +1,496 @@
+{
+  "_help": "Ова е единствената датотека за ставки и контакти. Упатство: README.md",
+  "shop": {
+    "name": "thriftdrop.mk",
+    "owner": "Боби Здравевски",
+    "city": "Битола",
+    "country": "Северна Македонија",
+    "tagline": "Од рака во рака!",
+    "phoneDisplay": "077 647 649",
+    "phoneInternational": "+38977647649",
+    "email": "mp_marija@hotmail.com",
+    "pickupNote": "Нема онлајн плаќање. Плаќањето и преземањето се договараат приватно — преземање во Битола или достава по договор.",
+    "exampleNotice": "",
+    "messengerId": "thriftdrop.mk",
+    "facebookUrl": "https://www.facebook.com/thriftdrop.mk/",
+    "messengerPageId": "1527713397095217"
+  },
+  "items": [
+    {
+      "id": "pantaloni-minimal",
+      "name": "Панталони Minimal",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "36",
+      "sizeNote": "одговара на XS",
+      "price": 2000,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Сиви панталони. Големина 36, одговара на XS.",
+      "photos": [
+        "images/pantaloni-minimal.jpg"
+      ]
+    },
+    {
+      "id": "zara-top",
+      "name": "Zara топ",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "S",
+      "price": 800,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Пругаст Zara топ.",
+      "photos": [
+        "images/zara-top.jpg"
+      ]
+    },
+    {
+      "id": "patiki-new-balance",
+      "name": "Патики New Balance",
+      "category": "Жени",
+      "type": "Обувки",
+      "size": "38",
+      "price": 1800,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Носени, но во одлична состојба",
+      "photos": [
+        "images/patiki-new-balance.jpg"
+      ]
+    },
+    {
+      "id": "blejzer-amisella",
+      "name": "Нов струкиран блејзер",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "38/M",
+      "sizes": [
+        "38",
+        "M"
+      ],
+      "price": 700,
+      "condition": "Нов",
+      "sold": false,
+      "description": "Се носи со 3/4 или со цела должина на ракавот",
+      "photos": [
+        "images/blejzer-amisella.jpg"
+      ]
+    },
+    {
+      "id": "hm-palto",
+      "name": "H&M палто",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "",
+      "price": 1300,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "",
+      "photos": [
+        "images/hm-palto.jpg"
+      ]
+    },
+    {
+      "id": "koton-sukna",
+      "name": "KOTON зимска сукна",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "S",
+      "price": 350,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "",
+      "photos": [
+        "images/koton-sukna.jpg"
+      ]
+    },
+    {
+      "id": "zara-kosula",
+      "name": "Zara oversized кошула",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "XS–M",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": 700,
+      "condition": "Како нова",
+      "sold": false,
+      "description": "",
+      "photos": [
+        "images/zara-kosula.jpg"
+      ]
+    },
+    {
+      "id": "zara-fustan",
+      "name": "Zara миди фустан",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "XS/S",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": 1000,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "",
+      "photos": [
+        "images/zara-fustan.jpg"
+      ]
+    },
+    {
+      "id": "zara-korset",
+      "name": "Zara корсет од еко кожа",
+      "category": "Жени",
+      "type": "Облека",
+      "size": "",
+      "price": 500,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Со страничен патент",
+      "photos": [
+        "images/zara-korset.jpg"
+      ]
+    },
+    {
+      "id": "teksas-jakna",
+      "name": "Тексас јакна",
+      "category": "Мажи",
+      "size": "M",
+      "price": 1200,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Класична тексас јакна, носена малку. Пример ставка.",
+      "photos": [
+        "images/teksas-jakna-1.svg",
+        "images/teksas-jakna-2.svg",
+        "images/teksas-jakna-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "volnen-dzemper",
+      "name": "Волнен џемпер",
+      "category": "Мажи",
+      "size": "L",
+      "price": 800,
+      "condition": "Добра",
+      "sold": false,
+      "description": "Топол волнен џемпер за зима. Пример ставка.",
+      "photos": [
+        "images/volnen-dzemper-1.svg",
+        "images/volnen-dzemper-2.svg",
+        "images/volnen-dzemper-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "pamucna-kosula",
+      "name": "Памучна кошула",
+      "category": "Мажи",
+      "size": "M",
+      "price": 450,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Светла памучна кошула, без оштетувања. Пример ставка.",
+      "photos": [
+        "images/pamucna-kosula-1.svg",
+        "images/pamucna-kosula-2.svg",
+        "images/pamucna-kosula-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "farmerki-32",
+      "name": "Фармерки",
+      "category": "Мажи",
+      "size": "32",
+      "price": 700,
+      "condition": "Добра",
+      "sold": true,
+      "description": "Темни фармерки. Оваа пример ставка е означена како продадена.",
+      "photos": [
+        "images/farmerki-32-1.svg",
+        "images/farmerki-32-2.svg",
+        "images/farmerki-32-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "sportski-dukser",
+      "name": "Спортски дуксер",
+      "category": "Мажи",
+      "size": "XL",
+      "price": 650,
+      "condition": "Добра",
+      "sold": false,
+      "description": "Мек дуксер за секој ден. Пример ставка.",
+      "photos": [
+        "images/sportski-dukser-1.svg",
+        "images/sportski-dukser-2.svg",
+        "images/sportski-dukser-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "zimska-jakna",
+      "name": "Зимска јакна",
+      "category": "Мажи",
+      "size": "L",
+      "price": 1500,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Топла зимска јакна со качулка. Пример ставка.",
+      "photos": [
+        "images/zimska-jakna-1.svg",
+        "images/zimska-jakna-2.svg",
+        "images/zimska-jakna-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "polo-maica",
+      "name": "Поло маица",
+      "category": "Мажи",
+      "size": "M",
+      "price": 350,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Поло маица со кратки ракави. Пример ставка.",
+      "photos": [
+        "images/polo-maica-1.svg",
+        "images/polo-maica-2.svg",
+        "images/polo-maica-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "pantaloni-34",
+      "name": "Панталони",
+      "category": "Мажи",
+      "size": "34",
+      "price": 600,
+      "condition": "Добра",
+      "sold": false,
+      "description": "Прави панталони за работа или излегување. Пример ставка.",
+      "photos": [
+        "images/pantaloni-34-1.svg",
+        "images/pantaloni-34-2.svg",
+        "images/pantaloni-34-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "kozna-jakna",
+      "name": "Кожна јакна",
+      "category": "Мажи",
+      "size": "L",
+      "price": 2200,
+      "condition": "Добра",
+      "sold": false,
+      "description": "Кожна јакна со природна патина. Пример ставка.",
+      "photos": [
+        "images/kozna-jakna-1.svg",
+        "images/kozna-jakna-2.svg",
+        "images/kozna-jakna-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "kratki-pantaloni",
+      "name": "Кратки панталони",
+      "category": "Мажи",
+      "size": "M",
+      "price": 400,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Летни кратки панталони. Пример ставка.",
+      "photos": [
+        "images/kratki-pantaloni-1.svg",
+        "images/kratki-pantaloni-2.svg",
+        "images/kratki-pantaloni-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "elek",
+      "name": "Елек",
+      "category": "Мажи",
+      "size": "S",
+      "price": 500,
+      "condition": "Добра",
+      "sold": false,
+      "description": "Лесен елек за пролет и есен. Пример ставка.",
+      "photos": [
+        "images/elek-1.svg",
+        "images/elek-2.svg",
+        "images/elek-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "trenerka",
+      "name": "Тренерка",
+      "category": "Мажи",
+      "size": "XL",
+      "price": 750,
+      "condition": "Задоволителна",
+      "sold": false,
+      "description": "Тренерка за дома и прошетка. Пример ставка.",
+      "photos": [
+        "images/trenerka-1.svg",
+        "images/trenerka-2.svg",
+        "images/trenerka-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "sako",
+      "name": "Сако",
+      "category": "Мажи",
+      "size": "50",
+      "price": 1100,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Сако за поформални прилики. Пример ставка.",
+      "photos": [
+        "images/sako-1.svg",
+        "images/sako-2.svg",
+        "images/sako-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "maica-s",
+      "name": "Маица",
+      "category": "Мажи",
+      "size": "S",
+      "price": 250,
+      "condition": "Добра",
+      "sold": true,
+      "description": "Обична маица. Оваа пример ставка е означена како продадена.",
+      "photos": [
+        "images/maica-s-1.svg",
+        "images/maica-s-2.svg",
+        "images/maica-s-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "karirana-kosula",
+      "name": "Карирана кошула",
+      "category": "Мажи",
+      "size": "L",
+      "price": 480,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Карирана кошула од памук. Пример ставка.",
+      "photos": [
+        "images/karirana-kosula-1.svg",
+        "images/karirana-kosula-2.svg",
+        "images/karirana-kosula-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "plisirano-zdolniste",
+      "name": "Плисирано здолниште",
+      "category": "Жени",
+      "size": "38",
+      "price": 600,
+      "condition": "Задоволителна",
+      "sold": true,
+      "description": "Плисирано здолниште. Оваа пример ставка е означена како продадена.",
+      "photos": [
+        "images/plisirano-zdolniste-1.svg",
+        "images/plisirano-zdolniste-2.svg",
+        "images/plisirano-zdolniste-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "jakna-m",
+      "name": "Јакна",
+      "category": "Жени",
+      "size": "M",
+      "price": 1100,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Кратка јакна за преодна сезона. Пример ставка.",
+      "photos": [
+        "images/jakna-m-1.svg",
+        "images/jakna-m-2.svg",
+        "images/jakna-m-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "svecen-fustan",
+      "name": "Свечен фустан",
+      "category": "Жени",
+      "size": "S",
+      "price": 1600,
+      "condition": "Одлична",
+      "sold": false,
+      "description": "Фустан за свечена прилика. Пример ставка.",
+      "photos": [
+        "images/svecen-fustan-1.svg",
+        "images/svecen-fustan-2.svg",
+        "images/svecen-fustan-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "kardigan",
+      "name": "Кардиган",
+      "category": "Жени",
+      "size": "L",
+      "price": 520,
+      "condition": "Добра",
+      "sold": false,
+      "description": "Долг кардиган. Пример ставка.",
+      "photos": [
+        "images/kardigan-1.svg",
+        "images/kardigan-2.svg",
+        "images/kardigan-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "helanki",
+      "name": "Хеланки",
+      "category": "Жени",
+      "size": "M",
+      "price": 320,
+      "condition": "Добра",
+      "sold": true,
+      "description": "Хеланки. Оваа пример ставка е означена како продадена.",
+      "photos": [
+        "images/helanki-1.svg",
+        "images/helanki-2.svg",
+        "images/helanki-3.svg"
+      ],
+      "type": "Облека"
+    },
+    {
+      "id": "bluza-rakavi",
+      "name": "Блуза со ракави",
+      "category": "Жени",
+      "size": "42",
+      "price": 470,
+      "condition": "Задоволителна",
+      "sold": false,
+      "description": "Блуза со долги ракави. Пример ставка.",
+      "photos": [
+        "images/bluza-rakavi-1.svg",
+        "images/bluza-rakavi-2.svg",
+        "images/bluza-rakavi-3.svg"
+      ],
+      "type": "Облека"
+    }
+  ]
+}
