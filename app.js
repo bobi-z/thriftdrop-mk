@@ -221,31 +221,22 @@ function closeMessengerPopup() {
 }
 
 function launchMessengerWindow(text) {
-  const pageId = String(state.shop?.messengerPageId || "1527713397095217").replace(/[^0-9]/g, "");
   const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-  const url = isMobile
-    ? messengerHref(state.shop, text)
-    : `https://www.facebook.com/messages/t/${pageId}`;
+  const fbPage = state.shop?.facebookUrl || "https://www.facebook.com/thriftdrop.mk/";
+  const url = isMobile ? messengerHref(state.shop, text) : fbPage;
 
   const hint = document.querySelector(".msg-popup-hint");
   if (navigator.clipboard && text) {
     navigator.clipboard.writeText(text).then(() => {
-      if (hint) hint.textContent = "Пораката е копирана — залепете ја (Ctrl+V / Paste) во чатот и испратете!";
+      if (hint) {
+        hint.textContent = isMobile
+          ? "Пораката е копирана — само испратете ја во Messenger!"
+          : "Пораката е копирана — кликнете „Message“ на нашата Facebook страница и залепете ја (Ctrl+V)!";
+      }
     }).catch(() => {});
   }
 
-  if (isMobile) {
-    window.open(url, "_blank", "noopener,noreferrer");
-    return;
-  }
-  const w = 520;
-  const h = 700;
-  const left = Math.max(0, Math.round(window.screenX + (window.outerWidth - w) / 2));
-  const top = Math.max(0, Math.round(window.screenY + (window.outerHeight - h) / 2));
-  const win = window.open(url, "thriftdrop_messenger", `width=${w},height=${h},left=${left},top=${top},resizable=yes,scrollbars=yes`);
-  if (!win) {
-    window.open(url, "_blank", "noopener,noreferrer");
-  }
+  window.open(url, "_blank", "noopener,noreferrer");
 }
 
 function uniqueSizes(items) {
